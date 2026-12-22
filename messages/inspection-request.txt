@@ -1,0 +1,6 @@
+# Inspection request
+Dear &NAME&,
+Inspect sample &REF& from batch &ITEM&.
+Record measurements and deviations before release on &DATE&.
+Kind regards,
+Example AG

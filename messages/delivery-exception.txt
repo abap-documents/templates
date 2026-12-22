@@ -1,0 +1,6 @@
+# Delivery exception
+Dear &NAME&,
+The carrier could not complete delivery of &REF&.
+Please confirm access to &PLACE& and a new delivery window.
+Kind regards,
+Example AG

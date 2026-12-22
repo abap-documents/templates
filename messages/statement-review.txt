@@ -1,0 +1,6 @@
+# Statement review
+Dear &NAME&,
+Please reconcile your account balance of &AMOUNT& as of &DATE&.
+Use reference &REF& when reporting any differences.
+Kind regards,
+Example AG

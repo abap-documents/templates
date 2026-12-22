@@ -1,0 +1,6 @@
+# Delivery date changed
+Dear &NAME&,
+The new delivery date for &REF& is &DATE&.
+Please confirm whether your team at &PLACE& can accept the shipment.
+Kind regards,
+Example AG

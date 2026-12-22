@@ -1,0 +1,6 @@
+# Packing slip
+Dear &NAME&,
+Package &REF& contains &QTY& of &ITEM&.
+Check the contents against the order before signing for receipt.
+Kind regards,
+Example AG

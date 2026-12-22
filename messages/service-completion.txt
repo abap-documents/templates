@@ -1,0 +1,6 @@
+# Service completion
+Dear &NAME&,
+Service order &REF& was completed at &PLACE& on &DATE&.
+Please review the attached record and report any outstanding work.
+Kind regards,
+Example AG

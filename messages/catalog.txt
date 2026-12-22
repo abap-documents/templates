@@ -1,0 +1,30 @@
+Sales|Quotation ready|We have prepared quotation &REF& for &ITEM&.|The quoted total is &AMOUNT&. Please reply by &DATE& with any changes.
+Sales|Order received|Your order &REF& has reached our team.|We will confirm availability of &ITEM& by &DATE&.
+Sales|Order confirmed|We reserved &QTY& of &ITEM& for order &REF&.|Delivery is planned for &DATE& at &PLACE&.
+Sales|Delivery date changed|The new delivery date for &REF& is &DATE&.|Please confirm whether your team at &PLACE& can accept the shipment.
+Sales|Return authorized|Use return number &REF& on the outer carton.|Please send &ITEM& to &PLACE& and keep the carrier receipt.
+Purchasing|Request for quotation|Please quote &QTY& of &ITEM& for delivery to &PLACE&.|Include lead time and freight cost. Refer to &REF& in your response by &DATE&.
+Purchasing|Purchase order|Please supply &QTY& of &ITEM& under reference &REF&.|Please confirm the unit price and delivery date before shipping.
+Purchasing|Receipt confirmation|We received &QTY& of &ITEM& at &PLACE&.|The receipt is recorded against &REF&. Inspection is pending.
+Purchasing|Short shipment|Our receipt for &REF& shows a shortage of &QTY& of &ITEM&.|Please confirm a replacement date or send a corrected delivery note.
+Purchasing|Supplier review|We will review delivery reliability for &ITEM& on &DATE&.|Please bring the corrective action log for &REF&.
+Logistics|Dispatch advice|Shipment &REF& left &PLACE& today.|The carrier reference is &TRACKING&. Expected arrival is &DATE&.
+Logistics|Collection ready|Order &REF& is ready at &PLACE&.|Bring the collection reference and arrange pickup by &DATE&.
+Logistics|Packing slip|Package &REF& contains &QTY& of &ITEM&.|Check the contents against the order before signing for receipt.
+Logistics|Dock appointment|Please use &PLACE& for shipment &REF& on &DATE&.|Give the driver tracking code &TRACKING& for check-in.
+Logistics|Delivery exception|The carrier could not complete delivery of &REF&.|Please confirm access to &PLACE& and a new delivery window.
+Finance|Invoice cover|Invoice &REF& for &AMOUNT& is attached.|Use the payment reference on the invoice. Contact us if the file cannot be opened.
+Finance|Payment reminder|We have an open balance of &AMOUNT& for &REF&.|The recorded due date is &DATE&. If already paid, please send the remittance reference.
+Finance|Remittance advice|Payment &REF& for &AMOUNT& was recorded on &DATE&.|Please match this amount to the open items in the attached statement.
+Finance|Credit memo|Credit memo &REF& adjusts your account by &AMOUNT&.|The adjustment relates to &ITEM&. Please check the attached breakdown.
+Finance|Statement review|Please reconcile your account balance of &AMOUNT& as of &DATE&.|Use reference &REF& when reporting any differences.
+Production|Work order|Prepare &QTY& of &ITEM& for work order &REF&.|Stage the materials at &PLACE& and record the actual consumption.
+Production|Material request|Move &QTY& of &ITEM& to &PLACE&.|Post the movement against reservation &REF& before &DATE&.
+Production|Inspection request|Inspect sample &REF& from batch &ITEM&.|Record measurements and deviations before release on &DATE&.
+Production|Maintenance window|Maintenance at &PLACE& is scheduled for &DATE&.|Track outstanding work under &REF& and confirm readiness before restart.
+Production|Quality hold|Keep &ITEM& at &PLACE& on hold under &REF&.|Await documented release before moving this stock.
+Reporting|Monthly close|The period ending &DATE& has a preliminary balance of &AMOUNT&.|Review the exceptions in report &REF& before sign-off.
+Reporting|Sales summary|Sales of &ITEM& reached &AMOUNT& for the period ending &DATE&.|The regional breakdown is available in report &REF&.
+Reporting|Stock overview|Inventory at &PLACE& shows &QTY& of &ITEM&.|Compare the count with the snapshot dated &DATE&.
+General|Meeting invitation|Please join the review of &REF& on &DATE& at &PLACE&.|Bring open questions and the latest decision log.
+General|Service completion|Service order &REF& was completed at &PLACE& on &DATE&.|Please review the attached record and report any outstanding work.

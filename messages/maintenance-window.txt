@@ -1,0 +1,6 @@
+# Maintenance window
+Dear &NAME&,
+Maintenance at &PLACE& is scheduled for &DATE&.
+Track outstanding work under &REF& and confirm readiness before restart.
+Kind regards,
+Example AG

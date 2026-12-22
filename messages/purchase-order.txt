@@ -1,0 +1,6 @@
+# Purchase order
+Dear &NAME&,
+Please supply &QTY& of &ITEM& under reference &REF&.
+Please confirm the unit price and delivery date before shipping.
+Kind regards,
+Example AG

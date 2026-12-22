@@ -1,0 +1,6 @@
+# Stock overview
+Dear &NAME&,
+Inventory at &PLACE& shows &QTY& of &ITEM&.
+Compare the count with the snapshot dated &DATE&.
+Kind regards,
+Example AG

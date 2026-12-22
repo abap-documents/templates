@@ -1,0 +1,6 @@
+# Quotation ready
+Dear &NAME&,
+We have prepared quotation &REF& for &ITEM&.
+The quoted total is &AMOUNT&. Please reply by &DATE& with any changes.
+Kind regards,
+Example AG

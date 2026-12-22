@@ -1,0 +1,6 @@
+# Return authorized
+Dear &NAME&,
+Use return number &REF& on the outer carton.
+Please send &ITEM& to &PLACE& and keep the carrier receipt.
+Kind regards,
+Example AG

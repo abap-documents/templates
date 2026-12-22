@@ -1,0 +1,6 @@
+# Receipt confirmation
+Dear &NAME&,
+We received &QTY& of &ITEM& at &PLACE&.
+The receipt is recorded against &REF&. Inspection is pending.
+Kind regards,
+Example AG

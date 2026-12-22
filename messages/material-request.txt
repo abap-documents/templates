@@ -1,0 +1,6 @@
+# Material request
+Dear &NAME&,
+Move &QTY& of &ITEM& to &PLACE&.
+Post the movement against reservation &REF& before &DATE&.
+Kind regards,
+Example AG

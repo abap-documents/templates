@@ -1,0 +1,6 @@
+# Invoice cover
+Dear &NAME&,
+Invoice &REF& for &AMOUNT& is attached.
+Use the payment reference on the invoice. Contact us if the file cannot be opened.
+Kind regards,
+Example AG

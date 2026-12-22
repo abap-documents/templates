@@ -1,0 +1,6 @@
+# Short shipment
+Dear &NAME&,
+Our receipt for &REF& shows a shortage of &QTY& of &ITEM&.
+Please confirm a replacement date or send a corrected delivery note.
+Kind regards,
+Example AG
