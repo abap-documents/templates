@@ -1,5 +1,7 @@
 # Business templates for ABAP
 
+[30 editable messages and ABAP examples](messages/) · [Choose a template in Studio](https://abap-documents.github.io/app-document-studio/)
+
 Download a Word file, edit its text and styles, then fill it with [abap-docx](https://github.com/abap-documents/abap-docx). Each example uses the same fictional 32-item order.
 
 | Template | Filled example |

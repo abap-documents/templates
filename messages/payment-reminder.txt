@@ -1,0 +1,6 @@
+# Payment reminder
+Dear &NAME&,
+We have an open balance of &AMOUNT& for &REF&.
+The recorded due date is &DATE&. If already paid, please send the remittance reference.
+Kind regards,
+Example AG

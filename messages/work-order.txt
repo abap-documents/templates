@@ -1,0 +1,6 @@
+# Work order
+Dear &NAME&,
+Prepare &QTY& of &ITEM& for work order &REF&.
+Stage the materials at &PLACE& and record the actual consumption.
+Kind regards,
+Example AG

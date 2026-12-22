@@ -1,0 +1,403 @@
+[
+  {
+    "id": "quotation-ready",
+    "group": "Sales",
+    "name": "Quotation ready",
+    "source": "# Quotation ready\nDear &NAME&,\nWe have prepared quotation &REF& for &ITEM&.\nThe quoted total is &AMOUNT&. Please reply by &DATE& with any changes.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Quotation ready\nDear Alex Miller,\nWe have prepared quotation 4711 for pump assemblies.\nThe quoted total is 1,450.00 EUR. Please reply by 2027-03-15 with any changes.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "order-received",
+    "group": "Sales",
+    "name": "Order received",
+    "source": "# Order received\nDear &NAME&,\nYour order &REF& has reached our team.\nWe will confirm availability of &ITEM& by &DATE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Order received\nDear Alex Miller,\nYour order 4711 has reached our team.\nWe will confirm availability of pump assemblies by 2027-03-15.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "order-confirmed",
+    "group": "Sales",
+    "name": "Order confirmed",
+    "source": "# Order confirmed\nDear &NAME&,\nWe reserved &QTY& of &ITEM& for order &REF&.\nDelivery is planned for &DATE& at &PLACE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Order confirmed\nDear Alex Miller,\nWe reserved 12 units of pump assemblies for order 4711.\nDelivery is planned for 2027-03-15 at Dock 4.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "delivery-date-changed",
+    "group": "Sales",
+    "name": "Delivery date changed",
+    "source": "# Delivery date changed\nDear &NAME&,\nThe new delivery date for &REF& is &DATE&.\nPlease confirm whether your team at &PLACE& can accept the shipment.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Delivery date changed\nDear Alex Miller,\nThe new delivery date for 4711 is 2027-03-15.\nPlease confirm whether your team at Dock 4 can accept the shipment.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "return-authorized",
+    "group": "Sales",
+    "name": "Return authorized",
+    "source": "# Return authorized\nDear &NAME&,\nUse return number &REF& on the outer carton.\nPlease send &ITEM& to &PLACE& and keep the carrier receipt.\nKind regards,\nExample AG",
+    "values": {
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Return authorized\nDear Alex Miller,\nUse return number 4711 on the outer carton.\nPlease send pump assemblies to Dock 4 and keep the carrier receipt.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "request-for-quotation",
+    "group": "Purchasing",
+    "name": "Request for quotation",
+    "source": "# Request for quotation\nDear &NAME&,\nPlease quote &QTY& of &ITEM& for delivery to &PLACE&.\nInclude lead time and freight cost. Refer to &REF& in your response by &DATE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Request for quotation\nDear Alex Miller,\nPlease quote 12 units of pump assemblies for delivery to Dock 4.\nInclude lead time and freight cost. Refer to 4711 in your response by 2027-03-15.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "purchase-order",
+    "group": "Purchasing",
+    "name": "Purchase order",
+    "source": "# Purchase order\nDear &NAME&,\nPlease supply &QTY& of &ITEM& under reference &REF&.\nPlease confirm the unit price and delivery date before shipping.\nKind regards,\nExample AG",
+    "values": {
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Purchase order\nDear Alex Miller,\nPlease supply 12 units of pump assemblies under reference 4711.\nPlease confirm the unit price and delivery date before shipping.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "receipt-confirmation",
+    "group": "Purchasing",
+    "name": "Receipt confirmation",
+    "source": "# Receipt confirmation\nDear &NAME&,\nWe received &QTY& of &ITEM& at &PLACE&.\nThe receipt is recorded against &REF&. Inspection is pending.\nKind regards,\nExample AG",
+    "values": {
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Receipt confirmation\nDear Alex Miller,\nWe received 12 units of pump assemblies at Dock 4.\nThe receipt is recorded against 4711. Inspection is pending.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "short-shipment",
+    "group": "Purchasing",
+    "name": "Short shipment",
+    "source": "# Short shipment\nDear &NAME&,\nOur receipt for &REF& shows a shortage of &QTY& of &ITEM&.\nPlease confirm a replacement date or send a corrected delivery note.\nKind regards,\nExample AG",
+    "values": {
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Short shipment\nDear Alex Miller,\nOur receipt for 4711 shows a shortage of 12 units of pump assemblies.\nPlease confirm a replacement date or send a corrected delivery note.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "supplier-review",
+    "group": "Purchasing",
+    "name": "Supplier review",
+    "source": "# Supplier review\nDear &NAME&,\nWe will review delivery reliability for &ITEM& on &DATE&.\nPlease bring the corrective action log for &REF&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Supplier review\nDear Alex Miller,\nWe will review delivery reliability for pump assemblies on 2027-03-15.\nPlease bring the corrective action log for 4711.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "dispatch-advice",
+    "group": "Logistics",
+    "name": "Dispatch advice",
+    "source": "# Dispatch advice\nDear &NAME&,\nShipment &REF& left &PLACE& today.\nThe carrier reference is &TRACKING&. Expected arrival is &DATE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711",
+      "TRACKING": "TR-2042"
+    },
+    "preview": "# Dispatch advice\nDear Alex Miller,\nShipment 4711 left Dock 4 today.\nThe carrier reference is TR-2042. Expected arrival is 2027-03-15.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "collection-ready",
+    "group": "Logistics",
+    "name": "Collection ready",
+    "source": "# Collection ready\nDear &NAME&,\nOrder &REF& is ready at &PLACE&.\nBring the collection reference and arrange pickup by &DATE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Collection ready\nDear Alex Miller,\nOrder 4711 is ready at Dock 4.\nBring the collection reference and arrange pickup by 2027-03-15.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "packing-slip",
+    "group": "Logistics",
+    "name": "Packing slip",
+    "source": "# Packing slip\nDear &NAME&,\nPackage &REF& contains &QTY& of &ITEM&.\nCheck the contents against the order before signing for receipt.\nKind regards,\nExample AG",
+    "values": {
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Packing slip\nDear Alex Miller,\nPackage 4711 contains 12 units of pump assemblies.\nCheck the contents against the order before signing for receipt.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "dock-appointment",
+    "group": "Logistics",
+    "name": "Dock appointment",
+    "source": "# Dock appointment\nDear &NAME&,\nPlease use &PLACE& for shipment &REF& on &DATE&.\nGive the driver tracking code &TRACKING& for check-in.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711",
+      "TRACKING": "TR-2042"
+    },
+    "preview": "# Dock appointment\nDear Alex Miller,\nPlease use Dock 4 for shipment 4711 on 2027-03-15.\nGive the driver tracking code TR-2042 for check-in.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "delivery-exception",
+    "group": "Logistics",
+    "name": "Delivery exception",
+    "source": "# Delivery exception\nDear &NAME&,\nThe carrier could not complete delivery of &REF&.\nPlease confirm access to &PLACE& and a new delivery window.\nKind regards,\nExample AG",
+    "values": {
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Delivery exception\nDear Alex Miller,\nThe carrier could not complete delivery of 4711.\nPlease confirm access to Dock 4 and a new delivery window.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "invoice-cover",
+    "group": "Finance",
+    "name": "Invoice cover",
+    "source": "# Invoice cover\nDear &NAME&,\nInvoice &REF& for &AMOUNT& is attached.\nUse the payment reference on the invoice. Contact us if the file cannot be opened.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Invoice cover\nDear Alex Miller,\nInvoice 4711 for 1,450.00 EUR is attached.\nUse the payment reference on the invoice. Contact us if the file cannot be opened.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "payment-reminder",
+    "group": "Finance",
+    "name": "Payment reminder",
+    "source": "# Payment reminder\nDear &NAME&,\nWe have an open balance of &AMOUNT& for &REF&.\nThe recorded due date is &DATE&. If already paid, please send the remittance reference.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Payment reminder\nDear Alex Miller,\nWe have an open balance of 1,450.00 EUR for 4711.\nThe recorded due date is 2027-03-15. If already paid, please send the remittance reference.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "remittance-advice",
+    "group": "Finance",
+    "name": "Remittance advice",
+    "source": "# Remittance advice\nDear &NAME&,\nPayment &REF& for &AMOUNT& was recorded on &DATE&.\nPlease match this amount to the open items in the attached statement.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Remittance advice\nDear Alex Miller,\nPayment 4711 for 1,450.00 EUR was recorded on 2027-03-15.\nPlease match this amount to the open items in the attached statement.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "credit-memo",
+    "group": "Finance",
+    "name": "Credit memo",
+    "source": "# Credit memo\nDear &NAME&,\nCredit memo &REF& adjusts your account by &AMOUNT&.\nThe adjustment relates to &ITEM&. Please check the attached breakdown.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Credit memo\nDear Alex Miller,\nCredit memo 4711 adjusts your account by 1,450.00 EUR.\nThe adjustment relates to pump assemblies. Please check the attached breakdown.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "statement-review",
+    "group": "Finance",
+    "name": "Statement review",
+    "source": "# Statement review\nDear &NAME&,\nPlease reconcile your account balance of &AMOUNT& as of &DATE&.\nUse reference &REF& when reporting any differences.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Statement review\nDear Alex Miller,\nPlease reconcile your account balance of 1,450.00 EUR as of 2027-03-15.\nUse reference 4711 when reporting any differences.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "work-order",
+    "group": "Production",
+    "name": "Work order",
+    "source": "# Work order\nDear &NAME&,\nPrepare &QTY& of &ITEM& for work order &REF&.\nStage the materials at &PLACE& and record the actual consumption.\nKind regards,\nExample AG",
+    "values": {
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Work order\nDear Alex Miller,\nPrepare 12 units of pump assemblies for work order 4711.\nStage the materials at Dock 4 and record the actual consumption.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "material-request",
+    "group": "Production",
+    "name": "Material request",
+    "source": "# Material request\nDear &NAME&,\nMove &QTY& of &ITEM& to &PLACE&.\nPost the movement against reservation &REF& before &DATE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "QTY": "12 units",
+      "REF": "4711"
+    },
+    "preview": "# Material request\nDear Alex Miller,\nMove 12 units of pump assemblies to Dock 4.\nPost the movement against reservation 4711 before 2027-03-15.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "inspection-request",
+    "group": "Production",
+    "name": "Inspection request",
+    "source": "# Inspection request\nDear &NAME&,\nInspect sample &REF& from batch &ITEM&.\nRecord measurements and deviations before release on &DATE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Inspection request\nDear Alex Miller,\nInspect sample 4711 from batch pump assemblies.\nRecord measurements and deviations before release on 2027-03-15.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "maintenance-window",
+    "group": "Production",
+    "name": "Maintenance window",
+    "source": "# Maintenance window\nDear &NAME&,\nMaintenance at &PLACE& is scheduled for &DATE&.\nTrack outstanding work under &REF& and confirm readiness before restart.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Maintenance window\nDear Alex Miller,\nMaintenance at Dock 4 is scheduled for 2027-03-15.\nTrack outstanding work under 4711 and confirm readiness before restart.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "quality-hold",
+    "group": "Production",
+    "name": "Quality hold",
+    "source": "# Quality hold\nDear &NAME&,\nKeep &ITEM& at &PLACE& on hold under &REF&.\nAwait documented release before moving this stock.\nKind regards,\nExample AG",
+    "values": {
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Quality hold\nDear Alex Miller,\nKeep pump assemblies at Dock 4 on hold under 4711.\nAwait documented release before moving this stock.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "monthly-close",
+    "group": "Reporting",
+    "name": "Monthly close",
+    "source": "# Monthly close\nDear &NAME&,\nThe period ending &DATE& has a preliminary balance of &AMOUNT&.\nReview the exceptions in report &REF& before sign-off.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Monthly close\nDear Alex Miller,\nThe period ending 2027-03-15 has a preliminary balance of 1,450.00 EUR.\nReview the exceptions in report 4711 before sign-off.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "sales-summary",
+    "group": "Reporting",
+    "name": "Sales summary",
+    "source": "# Sales summary\nDear &NAME&,\nSales of &ITEM& reached &AMOUNT& for the period ending &DATE&.\nThe regional breakdown is available in report &REF&.\nKind regards,\nExample AG",
+    "values": {
+      "AMOUNT": "1,450.00 EUR",
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "REF": "4711"
+    },
+    "preview": "# Sales summary\nDear Alex Miller,\nSales of pump assemblies reached 1,450.00 EUR for the period ending 2027-03-15.\nThe regional breakdown is available in report 4711.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "stock-overview",
+    "group": "Reporting",
+    "name": "Stock overview",
+    "source": "# Stock overview\nDear &NAME&,\nInventory at &PLACE& shows &QTY& of &ITEM&.\nCompare the count with the snapshot dated &DATE&.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "ITEM": "pump assemblies",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "QTY": "12 units"
+    },
+    "preview": "# Stock overview\nDear Alex Miller,\nInventory at Dock 4 shows 12 units of pump assemblies.\nCompare the count with the snapshot dated 2027-03-15.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "meeting-invitation",
+    "group": "General",
+    "name": "Meeting invitation",
+    "source": "# Meeting invitation\nDear &NAME&,\nPlease join the review of &REF& on &DATE& at &PLACE&.\nBring open questions and the latest decision log.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Meeting invitation\nDear Alex Miller,\nPlease join the review of 4711 on 2027-03-15 at Dock 4.\nBring open questions and the latest decision log.\nKind regards,\nExample AG"
+  },
+  {
+    "id": "service-completion",
+    "group": "General",
+    "name": "Service completion",
+    "source": "# Service completion\nDear &NAME&,\nService order &REF& was completed at &PLACE& on &DATE&.\nPlease review the attached record and report any outstanding work.\nKind regards,\nExample AG",
+    "values": {
+      "DATE": "2027-03-15",
+      "NAME": "Alex Miller",
+      "PLACE": "Dock 4",
+      "REF": "4711"
+    },
+    "preview": "# Service completion\nDear Alex Miller,\nService order 4711 was completed at Dock 4 on 2027-03-15.\nPlease review the attached record and report any outstanding work.\nKind regards,\nExample AG"
+  }
+]

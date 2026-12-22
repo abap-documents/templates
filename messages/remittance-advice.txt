@@ -1,0 +1,6 @@
+# Remittance advice
+Dear &NAME&,
+Payment &REF& for &AMOUNT& was recorded on &DATE&.
+Please match this amount to the open items in the attached statement.
+Kind regards,
+Example AG

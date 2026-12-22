@@ -1,0 +1,6 @@
+# Meeting invitation
+Dear &NAME&,
+Please join the review of &REF& on &DATE& at &PLACE&.
+Bring open questions and the latest decision log.
+Kind regards,
+Example AG

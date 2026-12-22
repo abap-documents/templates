@@ -1,0 +1,6 @@
+# Order confirmed
+Dear &NAME&,
+We reserved &QTY& of &ITEM& for order &REF&.
+Delivery is planned for &DATE& at &PLACE&.
+Kind regards,
+Example AG

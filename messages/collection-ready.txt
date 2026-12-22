@@ -1,0 +1,6 @@
+# Collection ready
+Dear &NAME&,
+Order &REF& is ready at &PLACE&.
+Bring the collection reference and arrange pickup by &DATE&.
+Kind regards,
+Example AG

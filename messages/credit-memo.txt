@@ -1,0 +1,6 @@
+# Credit memo
+Dear &NAME&,
+Credit memo &REF& adjusts your account by &AMOUNT&.
+The adjustment relates to &ITEM&. Please check the attached breakdown.
+Kind regards,
+Example AG

@@ -1,0 +1,6 @@
+# Request for quotation
+Dear &NAME&,
+Please quote &QTY& of &ITEM& for delivery to &PLACE&.
+Include lead time and freight cost. Refer to &REF& in your response by &DATE&.
+Kind regards,
+Example AG

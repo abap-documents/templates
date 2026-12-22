@@ -1,0 +1,6 @@
+# Supplier review
+Dear &NAME&,
+We will review delivery reliability for &ITEM& on &DATE&.
+Please bring the corrective action log for &REF&.
+Kind regards,
+Example AG

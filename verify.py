@@ -13,3 +13,10 @@ for name in ("quotation", "order-confirmation", "pro-forma"):
         assert "ACME GmbH" in parts["word/header1.xml"]
         assert "{" not in "".join(parts.values()), name
         print(name, "OK")
+
+for file in Path('shipping').glob('*.svg'):
+    ElementTree.parse(file)
+    zpl=file.with_suffix('.zpl').read_text()
+    assert '^XA' in zpl and '^XZ' in zpl
+for file in Path('reports').glob('*.pdf'):
+    assert file.read_bytes().startswith(b'%PDF') and file.with_suffix('.png').exists()

@@ -1,0 +1,6 @@
+# Sales summary
+Dear &NAME&,
+Sales of &ITEM& reached &AMOUNT& for the period ending &DATE&.
+The regional breakdown is available in report &REF&.
+Kind regards,
+Example AG

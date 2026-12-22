@@ -1,0 +1,6 @@
+# Monthly close
+Dear &NAME&,
+The period ending &DATE& has a preliminary balance of &AMOUNT&.
+Review the exceptions in report &REF& before sign-off.
+Kind regards,
+Example AG

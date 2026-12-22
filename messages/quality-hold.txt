@@ -1,0 +1,6 @@
+# Quality hold
+Dear &NAME&,
+Keep &ITEM& at &PLACE& on hold under &REF&.
+Await documented release before moving this stock.
+Kind regards,
+Example AG

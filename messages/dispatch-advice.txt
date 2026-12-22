@@ -1,0 +1,6 @@
+# Dispatch advice
+Dear &NAME&,
+Shipment &REF& left &PLACE& today.
+The carrier reference is &TRACKING&. Expected arrival is &DATE&.
+Kind regards,
+Example AG

@@ -1,0 +1,6 @@
+# Dock appointment
+Dear &NAME&,
+Please use &PLACE& for shipment &REF& on &DATE&.
+Give the driver tracking code &TRACKING& for check-in.
+Kind regards,
+Example AG

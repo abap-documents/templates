@@ -1,0 +1,6 @@
+# Order received
+Dear &NAME&,
+Your order &REF& has reached our team.
+We will confirm availability of &ITEM& by &DATE&.
+Kind regards,
+Example AG
