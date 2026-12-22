@@ -70,3 +70,9 @@ Add 30 editable Word letters and their filled, single-page PDF examples.
 [Browse the letters](letters/). Replace fields enclosed by braces in Word with abap-docx. The example uses REF 4711 when the source has no reference. The letters use a shared layout with seven department colors. Use the linked Studio for the corresponding message.
 
 Regenerate templates with `npm ci` and `node letters.mjs`. Check out abap-docx v0.6.0 next to this repository and run its `npm ci && npm run auto_transpile`. Then run `node fill-letters.mjs` here and `soffice --headless --convert-to pdf --outdir letters .filled/*.docx`. Run `python3 verify.py` and `python3 letters-check.py` with Poppler installed.
+
+## 0.4.0
+
+Add 25 German Word templates in eight business packs with five design families and verified PDF previews.
+
+[Browse the packs](packs/README.md). Each folder includes JSON, schema, ABAP binding example, editable Word template, PDF, HTML, thumbnail and expected text. Run npm ci and node packs.mjs. Build abap-business-documents 0.3.0 with npm test in a sibling folder and run node fill-packs.mjs. Convert .filled/*.docx with LibreOffice Writer into the same folder as PDF. Run python3 render-packs.py with Pillow and pypdfium2. Verify using python3 letters-check.py with Poppler.
