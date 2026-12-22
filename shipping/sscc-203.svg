@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="150mm" viewBox="0 0 800 1200">
+<rect width="800" height="1200" fill="#fff"/>
+<rect x="18" y="18" width="764" height="1164" fill="none" stroke="#000" stroke-width="4"/>
+<text transform="translate(48,64)" y="19.2" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="24" xml:space="preserve">SHIP TO</text>
+<text transform="translate(48,144)" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="48" xml:space="preserve"><tspan x="0" y="38.4">Example AG</tspan></text>
+<text transform="translate(48,320)" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="32" xml:space="preserve"><tspan x="0" y="25.6">Sample Road 2, 20095 Hamburg</tspan></text>
+<rect x="16" y="608" width="768" height="4" fill="#000"/>
+<text transform="translate(48,672)" y="25.6" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="32" xml:space="preserve">SSCC</text>
+<path transform="translate(88,752)" d="M0 0h8v256h-8zM12 0h4v256h-4zM24 0h12v256h-12zM44 0h16v256h-16zM64 0h4v256h-4zM72 0h12v256h-12zM88 0h8v256h-8zM100 0h8v256h-8zM116 0h8v256h-8zM132 0h4v256h-4zM148 0h4v256h-4zM156 0h8v256h-8zM176 0h8v256h-8zM192 0h8v256h-8zM204 0h8v256h-8zM220 0h12v256h-12zM236 0h8v256h-8zM248 0h12v256h-12zM264 0h4v256h-4zM272 0h12v256h-12zM288 0h8v256h-8zM308 0h8v256h-8zM320 0h8v256h-8zM336 0h8v256h-8zM352 0h8v256h-8zM364 0h8v256h-8zM380 0h8v256h-8zM396 0h8v256h-8zM408 0h8v256h-8zM424 0h8v256h-8zM440 0h8v256h-8zM452 0h8v256h-8zM468 0h8v256h-8zM484 0h12v256h-12zM500 0h4v256h-4zM512 0h8v256h-8zM528 0h4v256h-4zM544 0h4v256h-4zM560 0h8v256h-8zM572 0h8v256h-8zM592 0h12v256h-12zM608 0h4v256h-4zM616 0h8v256h-8z" fill="#000"/>
+<text transform="translate(96,1056)" y="25.6" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="32" xml:space="preserve">(00)340123450000000024</text>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="150mm" viewBox="0 0 2400 3600">
+<rect width="2400" height="3600" fill="#fff"/>
+<rect x="54" y="54" width="2292" height="3492" fill="none" stroke="#000" stroke-width="12"/>
+<text transform="translate(144,192)" y="57.6" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="72" xml:space="preserve">SHIP TO</text>
+<text transform="translate(144,432)" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="144" xml:space="preserve"><tspan x="0" y="115.2">Example AG</tspan></text>
+<text transform="translate(144,960)" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="96" xml:space="preserve"><tspan x="0" y="76.8">Sample Road 2, 20095 Hamburg</tspan></text>
+<rect x="48" y="1824" width="2304" height="12" fill="#000"/>
+<text transform="translate(144,2016)" y="76.8" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="96" xml:space="preserve">SSCC</text>
+<path transform="translate(264,2256)" d="M0 0h20v768h-20zM30 0h10v768h-10zM60 0h30v768h-30zM110 0h40v768h-40zM160 0h10v768h-10zM180 0h30v768h-30zM220 0h20v768h-20zM250 0h20v768h-20zM290 0h20v768h-20zM330 0h10v768h-10zM370 0h10v768h-10zM390 0h20v768h-20zM440 0h20v768h-20zM480 0h20v768h-20zM510 0h20v768h-20zM550 0h30v768h-30zM590 0h20v768h-20zM620 0h30v768h-30zM660 0h10v768h-10zM680 0h30v768h-30zM720 0h20v768h-20zM770 0h20v768h-20zM800 0h20v768h-20zM840 0h20v768h-20zM880 0h20v768h-20zM910 0h20v768h-20zM950 0h20v768h-20zM990 0h20v768h-20zM1020 0h20v768h-20zM1060 0h20v768h-20zM1100 0h20v768h-20zM1130 0h20v768h-20zM1170 0h20v768h-20zM1210 0h30v768h-30zM1250 0h10v768h-10zM1280 0h20v768h-20zM1320 0h10v768h-10zM1360 0h10v768h-10zM1400 0h20v768h-20zM1430 0h20v768h-20zM1480 0h30v768h-30zM1520 0h10v768h-10zM1540 0h20v768h-20z" fill="#000"/>
+<text transform="translate(288,3168)" y="76.8" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="96" xml:space="preserve">(00)340123450000000024</text>
+</svg>

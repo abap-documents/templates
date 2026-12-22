@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100mm" height="150mm" viewBox="0 0 1200 1800">
+<rect width="1200" height="1800" fill="#fff"/>
+<rect x="27" y="27" width="1146" height="1746" fill="none" stroke="#000" stroke-width="6"/>
+<text transform="translate(72,96)" y="28.8" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="36" xml:space="preserve">SHIP TO</text>
+<text transform="translate(72,216)" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="72" xml:space="preserve"><tspan x="0" y="57.6">Example AG</tspan></text>
+<text transform="translate(72,480)" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="48" xml:space="preserve"><tspan x="0" y="38.4">Sample Road 2, 20095 Hamburg</tspan></text>
+<rect x="24" y="912" width="1152" height="6" fill="#000"/>
+<text transform="translate(72,1008)" y="38.4" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="48" xml:space="preserve">SSCC</text>
+<path transform="translate(132,1128)" d="M0 0h12v384h-12zM18 0h6v384h-6zM36 0h18v384h-18zM66 0h24v384h-24zM96 0h6v384h-6zM108 0h18v384h-18zM132 0h12v384h-12zM150 0h12v384h-12zM174 0h12v384h-12zM198 0h6v384h-6zM222 0h6v384h-6zM234 0h12v384h-12zM264 0h12v384h-12zM288 0h12v384h-12zM306 0h12v384h-12zM330 0h18v384h-18zM354 0h12v384h-12zM372 0h18v384h-18zM396 0h6v384h-6zM408 0h18v384h-18zM432 0h12v384h-12zM462 0h12v384h-12zM480 0h12v384h-12zM504 0h12v384h-12zM528 0h12v384h-12zM546 0h12v384h-12zM570 0h12v384h-12zM594 0h12v384h-12zM612 0h12v384h-12zM636 0h12v384h-12zM660 0h12v384h-12zM678 0h12v384h-12zM702 0h12v384h-12zM726 0h18v384h-18zM750 0h6v384h-6zM768 0h12v384h-12zM792 0h6v384h-6zM816 0h6v384h-6zM840 0h12v384h-12zM858 0h12v384h-12zM888 0h18v384h-18zM912 0h6v384h-6zM924 0h12v384h-12z" fill="#000"/>
+<text transform="translate(144,1584)" y="38.4" font-family="Arial Narrow, Liberation Sans Narrow, DejaVu Sans Condensed, sans-serif" font-weight="bold" font-size="48" xml:space="preserve">(00)340123450000000024</text>
+</svg>
