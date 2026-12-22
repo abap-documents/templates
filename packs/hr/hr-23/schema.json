@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "required": [
+    "REF",
+    "PARTNER",
+    "DATE",
+    "DETAIL",
+    "ITEM"
+  ],
+  "properties": {
+    "REF": {
+      "type": "string",
+      "minLength": 1
+    },
+    "PARTNER": {
+      "type": "string",
+      "minLength": 1
+    },
+    "DATE": {
+      "type": "string",
+      "minLength": 1
+    },
+    "DETAIL": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ITEM": {
+      "type": "string",
+      "minLength": 1
+    }
+  }
+}
