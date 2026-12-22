@@ -62,3 +62,11 @@ The following full ABAP classes come from the same MIT-licensed samples revision
 | Delivery note | [Source](reports/zabapdoc_cl_adoc_smp_delivery.clas.abap) | [PDF](reports/delivery.pdf) | [Preview](reports/delivery.png) |
 | Quarterly report | [Source](reports/zabapdoc_cl_adoc_smp_chart.clas.abap) | [PDF](reports/chart.pdf) | [Preview](reports/chart.png) |
 | ZUGFeRD invoice | [Source](reports/zabapdoc_cl_adoc_smp_zugferd.clas.abap) | [PDF](reports/zugferd.pdf) | [Preview](reports/zugferd.png) |
+
+## 0.3.0
+
+Add 30 editable Word letters and their filled, single-page PDF examples.
+
+[Browse the letters](letters/). Replace fields enclosed by braces in Word with abap-docx. The example uses REF 4711 when the source has no reference. The letters use a shared layout with seven department colors. Use the linked Studio for the corresponding message.
+
+Regenerate templates with `npm ci` and `node letters.mjs`. Check out abap-docx v0.6.0 next to this repository and run its `npm ci && npm run auto_transpile`. Then run `node fill-letters.mjs` here and `soffice --headless --convert-to pdf --outdir letters .filled/*.docx`. Run `python3 verify.py` and `python3 letters-check.py` with Poppler installed.
