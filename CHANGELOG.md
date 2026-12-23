@@ -1,5 +1,9 @@
 # Changes
 
+## 0.6.0
+
+Add English Word templates and sample PDF files for all 25 business packs.
+
 ## 0.5.0
 
 Add ten bilingual print forms with page carries, field escaping, design overrides and price-free logistics documents.
