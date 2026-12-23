@@ -76,3 +76,7 @@ Regenerate templates with `npm ci` and `node letters.mjs`. Check out abap-docx v
 Add 25 German Word templates in eight business packs with five design families and verified PDF previews.
 
 [Browse the packs](packs/README.md). Each folder includes JSON, schema, ABAP binding example, editable Word template, PDF, HTML, thumbnail and expected text. Run npm ci and node packs.mjs. Build abap-business-documents 0.3.0 with npm test in a sibling folder and run node fill-packs.mjs. Convert .filled/*.docx with LibreOffice Writer into the same folder as PDF. Run python3 render-packs.py with Pillow and pypdfium2. Verify using python3 letters-check.py with Poppler.
+
+## Printable forms
+
+Run `node forms-test.mjs` to exercise all ten forms in German and English. Import `form` from forms.mjs with the calculated order, language and optional style overrides. The test contains a 25-line example. Amounts are integer cents except unit prices and adjustment which are decimal currency units. Use the Studio for validated amounts and an ABAP example. Keep the specific instructions in detail. Page groups contain 12 rows, long text may wrap onto extra sheets.
