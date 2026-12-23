@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.0
+
+Generate and verify all English template packs from source. Check Word fields, PDF text, language and catalog parity.
+
 ## 0.6.0
 
 Add English Word templates and sample PDF files for all 25 business packs.

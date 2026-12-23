@@ -12,3 +12,5 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y poppler-utils
       - run: python3 letters-check.py
       - run: node forms-test.mjs
+      - run: python3 english_check.py
+      - run: node english.mjs && python3 english_check.py
