@@ -1,0 +1,16 @@
+import {source} from './layout-source.mjs';
+const {render}=await import(source);
+import fs from 'node:fs';
+const titles='Quotation|Order confirmation|Invoice|Credit note|Request for quotation|Purchase order|Order change|Delivery note|Packing list|Shipping label|Payment reminder|Remittance advice|Account statement|Service report|Maintenance record|Repair order|Production order|Routing sheet|Material withdrawal|Inspection record|Deviation report|Certificate|Attendance record|Invitation|Information letter'.split('|');
+const notes='This offer is valid for 30 days.|Check the reserved quantity and delivery date.|Quote the invoice number when paying.|Apply this credit to the next shipment.|Please confirm pricing and lead time.|Please confirm the requested delivery date.|This quantity replaces the previous order.|Record shortages upon receipt.|Check the contents of each carton.|Keep dry. Scan at receiving.|Please settle the balance or provide proof of payment.|We have initiated this payment.|All receipts have been allocated.|We replaced the seal and tested the pump.|The safety inspection is complete.|Investigate the pressure loss and estimate repair costs.|Stage the material before production.|Final inspection follows assembly.|Book the withdrawal to the cost center.|Record the measured pressure.|Quarantine the affected batch.|The sample met the stated specification.|Participation in training is confirmed.|Join the workshop in Room 12.|Review the new receiving hours.'.split('|');
+const list=JSON.parse(fs.readFileSync('packs/index.json'));
+for(const [i,t] of list.entries()){
+ t.title=titles[i];t.dir='en/'+t.dir;
+ const dir=t.dir;fs.mkdirSync(dir,{recursive:true});
+ const blocks=[{kind:'heading',content:t.title},{kind:'paragraph',content:'Example AG   /   '+t.design},{kind:'header',cells:['Reference','Date','Recipient']},{kind:'row',cells:['&REF&','&DATE&','&NAME&']},{kind:'paragraph',content:notes[i]},{kind:'paragraph',content:'&DETAILS&'}];
+ const opts={color:['243653','164758','303947','222222','6040AC'][i%5],serif:i%5===0};
+ fs.writeFileSync(dir+'/template.docx',(await render(blocks,opts)).docx);
+ blocks[3].cells=[t.id.toUpperCase(),'2027-04-14','ACME GmbH'];blocks[5].content='Contact the service desk with this reference.';
+ fs.writeFileSync(dir+'/output.pdf',(await render(blocks,opts)).pdf);
+}
+fs.writeFileSync('en/packs/index.json',JSON.stringify(list,null,2)+'\n');
