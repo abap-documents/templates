@@ -1,0 +1,177 @@
+[
+  {
+    "group": "sales",
+    "id": "sales-01",
+    "title": "Quotation",
+    "design": "Classic",
+    "dir": "en/packs/sales/sales-01"
+  },
+  {
+    "group": "sales",
+    "id": "sales-02",
+    "title": "Order confirmation",
+    "design": "Modern",
+    "dir": "en/packs/sales/sales-02"
+  },
+  {
+    "group": "sales",
+    "id": "sales-03",
+    "title": "Invoice",
+    "design": "Industrial",
+    "dir": "en/packs/sales/sales-03"
+  },
+  {
+    "group": "sales",
+    "id": "sales-04",
+    "title": "Credit note",
+    "design": "Minimal",
+    "dir": "en/packs/sales/sales-04"
+  },
+  {
+    "group": "purchasing",
+    "id": "purchasing-05",
+    "title": "Request for quotation",
+    "design": "Corporate",
+    "dir": "en/packs/purchasing/purchasing-05"
+  },
+  {
+    "group": "purchasing",
+    "id": "purchasing-06",
+    "title": "Purchase order",
+    "design": "Classic",
+    "dir": "en/packs/purchasing/purchasing-06"
+  },
+  {
+    "group": "purchasing",
+    "id": "purchasing-07",
+    "title": "Order change",
+    "design": "Modern",
+    "dir": "en/packs/purchasing/purchasing-07"
+  },
+  {
+    "group": "logistics",
+    "id": "logistics-08",
+    "title": "Delivery note",
+    "design": "Industrial",
+    "dir": "en/packs/logistics/logistics-08"
+  },
+  {
+    "group": "logistics",
+    "id": "logistics-09",
+    "title": "Packing list",
+    "design": "Minimal",
+    "dir": "en/packs/logistics/logistics-09"
+  },
+  {
+    "group": "logistics",
+    "id": "logistics-10",
+    "title": "Shipping label",
+    "design": "Corporate",
+    "dir": "en/packs/logistics/logistics-10"
+  },
+  {
+    "group": "finance",
+    "id": "finance-11",
+    "title": "Payment reminder",
+    "design": "Classic",
+    "dir": "en/packs/finance/finance-11"
+  },
+  {
+    "group": "finance",
+    "id": "finance-12",
+    "title": "Remittance advice",
+    "design": "Modern",
+    "dir": "en/packs/finance/finance-12"
+  },
+  {
+    "group": "finance",
+    "id": "finance-13",
+    "title": "Account statement",
+    "design": "Industrial",
+    "dir": "en/packs/finance/finance-13"
+  },
+  {
+    "group": "service",
+    "id": "service-14",
+    "title": "Service report",
+    "design": "Minimal",
+    "dir": "en/packs/service/service-14"
+  },
+  {
+    "group": "service",
+    "id": "service-15",
+    "title": "Maintenance record",
+    "design": "Corporate",
+    "dir": "en/packs/service/service-15"
+  },
+  {
+    "group": "service",
+    "id": "service-16",
+    "title": "Repair order",
+    "design": "Classic",
+    "dir": "en/packs/service/service-16"
+  },
+  {
+    "group": "production",
+    "id": "production-17",
+    "title": "Production order",
+    "design": "Modern",
+    "dir": "en/packs/production/production-17"
+  },
+  {
+    "group": "production",
+    "id": "production-18",
+    "title": "Routing sheet",
+    "design": "Industrial",
+    "dir": "en/packs/production/production-18"
+  },
+  {
+    "group": "production",
+    "id": "production-19",
+    "title": "Material withdrawal",
+    "design": "Minimal",
+    "dir": "en/packs/production/production-19"
+  },
+  {
+    "group": "quality",
+    "id": "quality-20",
+    "title": "Inspection record",
+    "design": "Corporate",
+    "dir": "en/packs/quality/quality-20"
+  },
+  {
+    "group": "quality",
+    "id": "quality-21",
+    "title": "Deviation report",
+    "design": "Classic",
+    "dir": "en/packs/quality/quality-21"
+  },
+  {
+    "group": "quality",
+    "id": "quality-22",
+    "title": "Certificate",
+    "design": "Modern",
+    "dir": "en/packs/quality/quality-22"
+  },
+  {
+    "group": "hr",
+    "id": "hr-23",
+    "title": "Attendance record",
+    "design": "Industrial",
+    "dir": "en/packs/hr/hr-23"
+  },
+  {
+    "group": "hr",
+    "id": "hr-24",
+    "title": "Invitation",
+    "design": "Minimal",
+    "dir": "en/packs/hr/hr-24"
+  },
+  {
+    "group": "hr",
+    "id": "hr-25",
+    "title": "Information letter",
+    "design": "Corporate",
+    "dir": "en/packs/hr/hr-25"
+  }
+]
