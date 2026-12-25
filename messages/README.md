@@ -1,6 +1,6 @@
 # Business correspondence
 
-Choose a template in [Studio](https://abap-documents.github.io/app-document-studio/) or open a TXT file in the [HTML editor](https://abap-documents.github.io/app-html-editor/). Sample values are in [catalog.json](catalog.json). Each ABAP snippet uses abap-textblocks.
+Choose a template in [Studio](https://abap-documents.github.io/app-document-studio/) or open a TXT file in the [text block editor](https://abap-documents.github.io/app-textblock-editor/?frame=1) with its email frame. Sample values are in [catalog.json](catalog.json). Each ABAP snippet uses abap-textblocks.
 
 - Sales · [Quotation ready](quotation-ready.txt) · [ABAP](quotation-ready.abap) · [Output](quotation-ready.html) · [Editor](https://abap-documents.github.io/app-document-studio/?template=quotation-ready)
 - Sales · [Order received](order-received.txt) · [ABAP](order-received.abap) · [Output](order-received.html) · [Editor](https://abap-documents.github.io/app-document-studio/?template=order-received)
