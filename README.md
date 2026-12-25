@@ -71,16 +71,12 @@ Add 30 editable Word letters and their filled, single-page PDF examples.
 
 Regenerate templates with `npm ci` and `node letters.mjs`. Check out abap-docx v0.6.0 next to this repository and run its `npm ci && npm run auto_transpile`. Then run `node fill-letters.mjs` here and `soffice --headless --convert-to pdf --outdir letters .filled/*.docx`. Run `python3 verify.py` and `python3 letters-check.py` with Poppler installed.
 
-## 0.4.0
+## Business packs
 
-Add 25 German Word templates in eight business packs with five design families and verified PDF previews.
+[Browse the 25 packs](en/packs/README.md): a Word template and a sample PDF for each document of eight departments, in five designs. Replace `&REF&`, `&DATE&`, `&NAME&` and `&DETAILS&`. Use fictional data only; the layouts demonstrate correspondence and do not replace formal invoices, shipping labels or certificates.
 
-[Browse the packs](packs/README.md). Each folder includes JSON, schema, ABAP binding example, editable Word template, PDF, HTML, thumbnail and expected text. Run npm ci and node packs.mjs. Build abap-business-documents 0.3.0 with npm test in a sibling folder and run node fill-packs.mjs. Convert .filled/*.docx with LibreOffice Writer into the same folder as PDF. Run python3 render-packs.py with Pillow and pypdfium2. Verify using python3 letters-check.py with Poppler.
+Run `node english.mjs` with Node 22 to generate the templates, the sample PDFs, `en/packs/index.json` and the list from the pinned layout renderer. Run `python3 english_check.py` with Poppler to check the release files and repeat after generation. Compare document content because Office metadata and PDF timestamps vary.
 
 ## Printable forms
 
-Run `node forms-test.mjs` to exercise all ten forms in German and English. Import `form` from forms.mjs with the calculated order, language and optional style overrides. The test contains a 25-line example. Amounts are integer cents except unit prices and adjustment which are decimal currency units. Use the Studio for validated amounts and an ABAP example. Keep the specific instructions in detail. Page groups contain 12 rows, long text may wrap onto extra sheets.
-
-## English gallery
-
-Run `node english.mjs` with Node 22 to generate 25 Word templates and sample PDFs from the pinned layout renderer. Run `python3 english_check.py` with Poppler to check the release files and repeat after generation. Compare document content because Office metadata and PDF timestamps vary. The older German packs retain their original paths.
+Run `node forms-test.mjs` to exercise all ten forms. Import `form` from forms.mjs and call it with the calculated order and optional style overrides: `form(order, {primary: '#125583'})`. `forms` holds the title and the three captions of each kind. The test contains a 25-line example. Amounts are integer cents except unit prices and adjustment which are decimal currency units. Use the Studio for validated amounts and an ABAP example. Keep the specific instructions in detail. Page groups contain 12 rows, long text may wrap onto extra sheets.

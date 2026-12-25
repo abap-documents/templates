@@ -1,5 +1,9 @@
 # Changes
 
+## 0.8.0
+
+English only. The 25 packs under `packs/` with their generator, fill and preview scripts are removed; the packs under `en/packs/` are the gallery, keep their paths and get a list in `en/packs/README.md`. `english.mjs` holds the catalog itself. The print forms have one language: `forms` holds plain captions instead of pairs, and `form(order, theme)` takes no language. Migration: call `form(order, theme)` instead of `form(order, 'en', theme)`, read `forms[kind][0]` without splitting it, and link `en/packs/<group>/<id>/` instead of `packs/<group>/<id>/`.
+
 ## 0.7.0
 
 Generate and verify all English template packs from source. Check Word fields, PDF text, language and catalog parity.
