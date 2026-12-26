@@ -5,7 +5,7 @@ const palette={Sales:'90364C',Purchasing:'2A5077',Logistics:'19645F',Finance:'58
 const para=(text,size,color,bold=false,before=0,after=180,extra={})=>new Paragraph({
  spacing:{before,after,line:330},children:[new TextRun({text,size,font:'Arial',color,bold})],...extra});
 const line=color=>({style:BorderStyle.SINGLE,size:14,color,space:11});
-let index='# Order correspondence\n\nUse the Word template with abap-docx. Each sample PDF uses fictional values.\n\n| Message | Template | Sample | Data |\n|---|---|---|---|\n';
+let index='# Order correspondence\n\nUse the Word template with abap-docx. Each sample PDF uses fictional values.\n\n| Message | Template | Sample | Studio |\n|---|---|---|---|\n';
 for(const item of catalog){
  const {id,name,group}=item,accent=palette[group];
  const lines=item.source.replace(/&(\w+)&/g,'{$1}').split('\n').slice(1);

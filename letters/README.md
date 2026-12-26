@@ -2,7 +2,7 @@
 
 Use the Word template with abap-docx. Each sample PDF uses fictional values.
 
-| Message | Template | Sample | Data |
+| Message | Template | Sample | Studio |
 |---|---|---|---|
 | Quotation ready | [Word](quotation-ready.docx) | [PDF](quotation-ready.pdf) | [Edit](https://abap-documents.github.io/app-document-studio/projects.html?template=quotation-ready) |
 | Order received | [Word](order-received.docx) | [PDF](order-received.pdf) | [Edit](https://abap-documents.github.io/app-document-studio/projects.html?template=order-received) |

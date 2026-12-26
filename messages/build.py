@@ -11,8 +11,8 @@ for source in (root/'catalog.txt').read_text().splitlines():
     values={k:sample[k] for k in fields}
     output=re.sub('&([A-Z]+)&',lambda m:values[m[1]],template)
     assert '&' not in output and len(fields)>1
-    page='<!doctype html><meta charset="utf-8"><title>'+name+'</title><article style="max-width:640px;margin:auto;font:16px/1.6 Arial;color:#243745"><h1 style="color:#963742">'+name+'</h1>'
-    page+=''.join('<p>'+html.escape(line)+'</p>' for line in output.splitlines()[1:])+'</article>'
+    page='<!doctype html><html lang="en"><meta charset="utf-8"><title>'+name+'</title><article style="max-width:640px;margin:auto;font:16px/1.6 Arial;color:#243745"><h1 style="color:#963742">'+name+'</h1>'
+    page+=''.join('<p>'+html.escape(line)+'</p>' for line in output.splitlines()[1:])+'</article></html>'
     code=['DATA(block) = zabapdoc_cl_adoc_textblocks=>create( ).',f'block->add( text = `{name}` style = `H1` ).']
     code += ['block->add( `'+line.replace('`','``')+'` ).' for line in template.splitlines()[1:]]
     code += [f'block->set( name = `{k}` value = `{v}` ).' for k,v in values.items()]
