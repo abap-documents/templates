@@ -26,3 +26,5 @@ assert(!form({...sample,kind:'DELIVERY'}).includes(' EUR'));
 // without an adjustment the form shows zero, not NaN
 const {adjustment,...plain}=sample;
 assert(form({...plain,kind:'INVOICE'}).includes('Adjustment 0.00 EUR'));
+// a long item name wraps in its own column; a number is never broken inside its digits
+assert(form({...sample,kind:'INVOICE'}).includes('td:not(:nth-child(2)){white-space:nowrap}'));

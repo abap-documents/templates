@@ -54,7 +54,7 @@ Run `node shipping.mjs` with a transpiled sibling checkout of abap-label v0.5.0 
 
 ## PDF layouts
 
-The following full ABAP classes come from the same MIT-licensed samples revision as the Word files. Install [samples](https://github.com/abap-documents/samples) and its prerequisites. Copy the desired layout under a new class name in your own package and replace the calls to the sample data provider with your data. The invoice uses abap-einvoice and the quarterly report uses abap-chart. Keep the invoice XML and visible totals derived from the same invoice.
+The following full ABAP classes come from version 0.2.2 of the MIT-licensed samples. Install [samples](https://github.com/abap-documents/samples) and its prerequisites. Copy the desired layout under a new class name in your own package and replace the calls to the sample data provider with your data. The invoice uses abap-einvoice and the quarterly report uses abap-chart. Keep the invoice XML and visible totals derived from the same invoice.
 
 | Layout | ABAP class | Result | First page |
 | --- | --- | --- | --- |

@@ -13,6 +13,7 @@ CLASS zabapdoc_cl_adoc_smp_letter DEFINITION
 
     CONSTANTS subject TYPE string VALUE `Your order 4500012345: delivery in two parts`.
 
+    "! The letter as a PDF
     CLASS-METHODS run
       RETURNING
         VALUE(result) TYPE xstring.
@@ -90,7 +91,8 @@ CLASS zabapdoc_cl_adoc_smp_letter IMPLEMENTATION.
     " the return address in small type above the recipient, as a window envelope shows it
     layout->set_y( 45 ).
     layout->set_font( font = pdf->font( )
-                      size = 7 )->text( |{ ls_seller-name }, { ls_seller-street }, { ls_seller-post_code } { ls_seller-city }| ).
+                      size = 7 )->text( |{ ls_seller-name }, { ls_seller-street }, | &&
+                                        |{ ls_seller-post_code } { ls_seller-city }| ).
     layout->add_space( 2 ).
     layout->set_font( font = pdf->font( )
                       size = 11 )->text( |{ ls_buyer-name }\nPurchasing department\n{ ls_buyer-street }\n| &&
@@ -107,7 +109,7 @@ CLASS zabapdoc_cl_adoc_smp_letter IMPLEMENTATION.
 
     result = VALUE #(
       ( `Dear Sir or Madam,` )
-      ( `thank you for your order 4500012345 of fasteners, cable and accessories. We are glad to confirm it ` &&
+      ( `Thank you for your order 4500012345 of fasteners, cable and accessories. We are glad to confirm it ` &&
         `in full. As the bolts in the sizes M10 and M12 are being plated this week, we deliver the order in ` &&
         `two parts: everything in stock leaves our warehouse on Monday, the rest follows nine days later. ` &&
         `The second part is sent at our cost.` )
