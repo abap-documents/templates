@@ -31,7 +31,7 @@ Preserve both row markers when editing the table. The pro forma layout has no ta
 
 ## Reproduce the examples
 
-Adapted from [samples at 6882626](https://github.com/abap-documents/samples/tree/6882626638b9c37581a92340ab48d7d4c6a38f11) under MIT. Check out that revision as a sibling directory named `samples`. In samples run `npm ci` and `npm run auto_transpile`. In this repository run `node check.mjs` to regenerate the examples and `python3 verify.py` to check the Word parts.
+Adapted from [samples at 1daaaed](https://github.com/abap-documents/samples/tree/1daaaed78c843c2e5573146c70199af7444c9287) under MIT. Check out that revision as a sibling directory named `samples`. In samples run `npm ci` and `npm run auto_transpile`. In this repository run `node check.mjs` to regenerate the examples and `python3 verify.py` to check the Word parts.
 
 ## Shipping labels
 
