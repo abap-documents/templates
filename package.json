@@ -1,1 +1,24 @@
-{"name":"document-letters","private":true,"type":"module","devDependencies":{"docx":"9.19.0"}}
+{
+  "name": "document-letters",
+  "description": "Word, PDF, label and message templates for ABAP",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abap-documents/templates.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abap-documents/templates/issues"
+  },
+  "homepage": "https://github.com/abap-documents/templates",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "python3 verify.py && python3 letters-check.py && node forms-test.mjs && python3 english_check.py"
+  },
+  "devDependencies": {
+    "docx": "9.19.0"
+  }
+}

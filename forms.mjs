@@ -31,7 +31,7 @@ export function form(x,theme={}){
    '<p>'+note+' '+esc(x.kind==='PROFORMA'?'':x.detail||x.terms)+'</p>'+
    (total&&i?transfer+' '+money(before):'')+
    '<table><thead><tr>'+['#','Item','Quantity',...(total?['Price','VAT','Net']:[])].map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table>'+
-   (total?(final?'<p>'+'Adjustment'+' '+money(Math.round(x.adjustment*100))+' · '+'Net'+' '+money(x.net)+' · '+'Tax'+' '+money(x.gross-x.net)+'</p><h2>'+total+' '+money(x.gross)+'</h2>':transfer+' '+money(carry)):'<p>'+'Signature'+' ___________________</p>')+
+   (total?(final?'<p>Adjustment '+money(Math.round((x.adjustment??0)*100))+' · Net '+money(x.net)+' · Tax '+money(x.gross-x.net)+'</p><h2>'+total+' '+money(x.gross)+'</h2>':transfer+' '+money(carry)):'<p>Signature ___________________</p>')+
    '<footer>'+esc(brand.footer)+'</footer></article>';
  }
  return '<!doctype html><html lang="en"><meta charset="utf-8"><title>'+title+'</title><style>body{font:11pt/1.45 system-ui;color:#183346}article{max-width:180mm;margin:1em auto;break-after:page;overflow-wrap:anywhere}article:last-child{break-after:auto}header,h2{color:'+brand.primary+';border-top:4px solid;padding-block:10px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px;border-bottom:1px solid #ccc}tr{break-inside:avoid}tr:nth-child(even){background:#f4f7fa}footer{margin-top:24px}</style>'+body+'</html>';

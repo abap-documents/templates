@@ -63,13 +63,11 @@ The following full ABAP classes come from the same MIT-licensed samples revision
 | Quarterly report | [Source](reports/zabapdoc_cl_adoc_smp_chart.clas.abap) | [PDF](reports/chart.pdf) | [Preview](reports/chart.png) |
 | ZUGFeRD invoice | [Source](reports/zabapdoc_cl_adoc_smp_zugferd.clas.abap) | [PDF](reports/zugferd.pdf) | [Preview](reports/zugferd.png) |
 
-## 0.3.0
+## Word letters
 
-Add 30 editable Word letters and their filled, single-page PDF examples.
+[Browse the 30 letters](letters/): an editable Word file and a filled PDF of one page for each. Replace fields enclosed by braces in Word with abap-docx. The example uses REF 4711 when the source has no reference. The letters use a shared layout with seven department colors. Use the linked Studio for the corresponding message.
 
-[Browse the letters](letters/). Replace fields enclosed by braces in Word with abap-docx. The example uses REF 4711 when the source has no reference. The letters use a shared layout with seven department colors. Use the linked Studio for the corresponding message.
-
-Regenerate templates with `npm ci` and `node letters.mjs`. Check out abap-docx v0.6.0 next to this repository and run its `npm ci && npm run auto_transpile`. Then run `node fill-letters.mjs` here and `soffice --headless --convert-to pdf --outdir letters .filled/*.docx`. Run `python3 verify.py` and `python3 letters-check.py` with Poppler installed.
+Regenerate templates with `npm ci` and `node letters.mjs`. Check out abap-docx v0.6.0 next to this repository and run its `npm ci && npm run auto_transpile`. Then run `node fill-letters.mjs` here and `soffice --headless --convert-to pdf --outdir letters .filled/*.docx`. Run `python3 verify.py` and, with Poppler installed, `python3 letters-check.py`.
 
 ## Business packs
 
@@ -79,4 +77,6 @@ Run `node english.mjs` with Node 22 to generate the templates, the sample PDFs, 
 
 ## Printable forms
 
-Run `node forms-test.mjs` to exercise all ten forms. Import `form` from forms.mjs and call it with the calculated order and optional style overrides: `form(order, {primary: '#125583'})`. `forms` holds the title and the three captions of each kind. The test contains a 25-line example. Amounts are integer cents except unit prices and adjustment which are decimal currency units. Use the Studio for validated amounts and an ABAP example. Keep the specific instructions in detail. Page groups contain 12 rows, long text may wrap onto extra sheets.
+Run `node forms-test.mjs` to exercise all ten forms. Import `form` from forms.mjs and call it with the calculated order and optional style overrides: `form(order, {primary: '#125583'})`. `forms` holds the title and the three captions of each kind. The test contains a 25-line example. Amounts are integer cents except unit prices and adjustment which are decimal currency units. Use the Studio for validated amounts and an ABAP example.
+
+An item is the array `[name, quantity, price, VAT rate, unit]`. `adjustment` is optional. `detail` replaces the payment terms on every form but the pro forma invoice, so put a delivery term, a reason or a dunning level there. A page has 12 rows; long text may wrap onto extra sheets.

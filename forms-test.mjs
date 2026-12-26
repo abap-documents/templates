@@ -14,3 +14,15 @@ assert.throws(()=>form(sample));
 assert.throws(()=>form({...sample,kind:'QUOTE'},{primary:'</style>'}));
 // the language argument of earlier versions is refused, not taken for a theme
 assert.throws(()=>form({...sample,kind:'QUOTE'},'en'));
+assert.throws(()=>form({...sample,kind:'QUOTE'},null));
+assert.throws(()=>form({...sample,kind:'QUOTE',items:[]}));
+// the sum of a page is carried to the next one, and only the last page has the total
+const pages=form({...sample,kind:'INVOICE'}).split('<article>').slice(1);
+assert.deepEqual(pages.map(p=>[...p.matchAll(/Carry forward ([0-9.]+) EUR/g)].map(m=>m[1])),[['120.00'],['120.00','240.00'],['240.00']]);
+assert.deepEqual(pages.map(p=>p.includes('Amount due 297.50 EUR')),[false,false,true]);
+// one full page needs no second one; logistics forms show no price
+assert.equal(form({...sample,kind:'INVOICE',items:sample.items.slice(0,12)}).match(/<article>/g).length,1);
+assert(!form({...sample,kind:'DELIVERY'}).includes(' EUR'));
+// without an adjustment the form shows zero, not NaN
+const {adjustment,...plain}=sample;
+assert(form({...plain,kind:'INVOICE'}).includes('Adjustment 0.00 EUR'));
