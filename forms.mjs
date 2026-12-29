@@ -11,13 +11,15 @@ export const forms={
  REMINDER:['Payment reminder','Due','Invoice reference','Outstanding'],
  DUNNING:['Payment demand','Deadline','Demand level','Balance due']
 };
-const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const esc=s=>String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 export function form(x,theme={}){
  if(!Object.hasOwn(forms,x.kind)||!x.items?.length||typeof theme!=='object'||theme===null)throw Error('Invalid form');
  const [title,date,note,total]=forms[x.kind];
  const brand={primary:'#16554b',header:x.seller,footer:'',...x.brand,...theme};
  if(!/^#[a-f0-9]{6}$/i.test(brand.primary))throw Error('Invalid color');
  const money=c=>esc((c/100).toFixed(2)+' '+x.currency);
+ // the rounding of a final invoice is part of the total and no tax; payments and credits leave the amount due
+ const rounding=x.rounding??0,due=x.dueCents??x.gross;
  let carry=0,body='';
  for(let i=0;i<x.items.length;i+=12){
   const before=carry,final=i+12>=x.items.length;
@@ -31,7 +33,7 @@ export function form(x,theme={}){
    '<p>'+note+' '+esc(x.kind==='PROFORMA'?'':x.detail||x.terms)+'</p>'+
    (total&&i?transfer+' '+money(before):'')+
    '<table><thead><tr>'+['#','Item','Quantity',...(total?['Price','VAT','Net']:[])].map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows+'</tbody></table>'+
-   (total?(final?'<p>Adjustment '+money(Math.round((x.adjustment??0)*100))+' · Net '+money(x.net)+' · Tax '+money(x.gross-x.net)+'</p><h2>'+total+' '+money(x.gross)+'</h2>':transfer+' '+money(carry)):'<p>Signature ___________________</p>')+
+   (total?(final?'<p>Adjustment '+money(Math.round((x.adjustment??0)*100))+' · Net '+money(x.net)+' · Tax '+money(x.gross-x.net-rounding)+(rounding?' · Rounding '+money(rounding):'')+(due===x.gross?'':' · Total '+money(x.gross)+' · Applied '+money(x.gross-due))+'</p><h2>'+total+' '+money(due)+'</h2>':transfer+' '+money(carry)):'<p>Signature ___________________</p>')+
    '<footer>'+esc(brand.footer)+'</footer></article>';
  }
  return '<!doctype html><html lang="en"><meta charset="utf-8"><title>'+title+'</title><style>body{font:11pt/1.45 system-ui;color:#183346}article{max-width:180mm;margin:1em auto;break-after:page;overflow-wrap:anywhere}article:last-child{break-after:auto}header,h2{color:'+brand.primary+';border-top:4px solid;padding-block:10px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px;border-bottom:1px solid #ccc}th:not(:nth-child(2)),td:not(:nth-child(2)){white-space:nowrap}tr{break-inside:avoid}tr:nth-child(even){background:#f4f7fa}footer{margin-top:24px}</style>'+body+'</html>';

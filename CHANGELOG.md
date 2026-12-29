@@ -2,6 +2,9 @@
 
 ## 0.8.1
 
+- A print form takes payments and credits off the amount due when the order carries `dueCents`, and names the total and what was applied. `gross` was printed as "Amount due" and "Outstanding".
+- The `rounding` of a final invoice is printed as rounding. It was part of the tax.
+- A field the order does not have stays empty. The form showed "undefined".
 - A long item name in a print form no longer breaks the numbers beside it: `1234567.5` was printed as `123`, `456`, `7.5` on three lines. Quantity, price, VAT and net stay on one line, and the name wraps in its own column.
 - The PDF layouts under `reports/` are those of samples 0.2.2. The barcode of the delivery note keeps its quiet zone to the right margin, the lines to sign on stay on one page with their sentence, and the quantities are added up per unit instead of pieces, metres and kilograms in one number. The ZUGFeRD invoice prints a quantity or a VAT rate with decimals as the XML has it.
 
