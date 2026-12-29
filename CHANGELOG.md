@@ -7,6 +7,7 @@
 - A field the order does not have stays empty. The form showed "undefined".
 - A long item name in a print form no longer breaks the numbers beside it: `1234567.5` was printed as `123`, `456`, `7.5` on three lines. Quantity, price, VAT and net stay on one line, and the name wraps in its own column.
 - The PDF layouts under `reports/` are those of samples 0.2.2. The barcode of the delivery note keeps its quiet zone to the right margin, the lines to sign on stay on one page with their sentence, and the quantities are added up per unit instead of pieces, metres and kilograms in one number. The ZUGFeRD invoice prints a quantity or a VAT rate with decimals as the XML has it.
+- The business packs have bold headings and table headers in the PDF, as in Word (abap-layout 0.3.1).
 
 ## 0.8.0
 
