@@ -5,7 +5,7 @@ import path from 'node:path';
 const cwd=process.env.LAYOUT_PATH||'.layout-source';
 if(!process.env.LAYOUT_PATH){
  fs.mkdirSync(cwd,{recursive:true});
- for(const args of [['init','-q'],['fetch','--depth=1','https://github.com/abap-documents/abap-layout.git','a307e530827d75e26b19afd2f7c28c448dd90a0c'],['checkout','-q','--detach','FETCH_HEAD']])run('git',args,{cwd,stdio:'inherit'});
+ for(const args of [['init','-q'],['fetch','--depth=1','https://github.com/abap-documents/abap-layout.git','b1ee913f0bb473cec15a7515cdf671c613741c56'],['checkout','-q','--detach','FETCH_HEAD']])run('git',args,{cwd,stdio:'inherit'});
  run('npm',['ci'],{cwd,stdio:'inherit'});
 }
 export const layout=path.resolve(cwd);

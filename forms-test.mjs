@@ -26,5 +26,10 @@ assert(!form({...sample,kind:'DELIVERY'}).includes(' EUR'));
 // without an adjustment the form shows zero, not NaN
 const {adjustment,...plain}=sample;
 assert(form({...plain,kind:'INVOICE'}).includes('Adjustment 0.00 EUR'));
+// a payment is taken off the amount due and named, the rounding of a final invoice is no tax
+assert(form({...plain,kind:'INVOICE',gross:29751,rounding:1,dueCents:19751}).includes('Net 250.00 EUR · Tax 47.50 EUR · Rounding 0.01 EUR · Total 297.51 EUR · Applied 100.00 EUR</p><h2>Amount due 197.51 EUR</h2>'));
+assert(form({...plain,kind:'INVOICE',rounding:0,dueCents:29750}).includes('Tax 47.50 EUR</p><h2>Amount due 297.50 EUR</h2>'));
+// a field the order does not have stays empty
+assert(!form({kind:'QUOTE',number:'1',seller:'A',buyer:'B',currency:'EUR',net:0,gross:0,items:[['Pump',1,0,0,'C62']]}).includes('undefined'));
 // a long item name wraps in its own column; a number is never broken inside its digits
 assert(form({...sample,kind:'INVOICE'}).includes('td:not(:nth-child(2)){white-space:nowrap}'));

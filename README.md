@@ -31,7 +31,7 @@ Preserve both row markers when editing the table. The pro forma layout has no ta
 
 ## Reproduce the examples
 
-Adapted from [samples at 1daaaed](https://github.com/abap-documents/samples/tree/1daaaed78c843c2e5573146c70199af7444c9287) under MIT. Check out that revision as a sibling directory named `samples`. In samples run `npm ci` and `npm run auto_transpile`. In this repository run `node check.mjs` to regenerate the examples and `python3 verify.py` to check the Word parts.
+Adapted from [samples at e346097](https://github.com/abap-documents/samples/tree/e346097fb730b0baaffa147ef551a7a55b62de84) under MIT. Check out that revision as a sibling directory named `samples`. In samples run `npm ci` and `npm run auto_transpile`. In this repository run `node check.mjs` to regenerate the examples and `python3 verify.py` to check the Word parts.
 
 ## Shipping labels
 
@@ -79,4 +79,4 @@ Run `node english.mjs` with Node 22 to generate the templates, the sample PDFs, 
 
 Run `node forms-test.mjs` to exercise all ten forms. Import `form` from forms.mjs and call it with the calculated order and optional style overrides: `form(order, {primary: '#125583'})`. `forms` holds the title and the three captions of each kind. The test contains a 25-line example. Amounts are integer cents except unit prices and adjustment which are decimal currency units. Use the Studio for validated amounts and an ABAP example.
 
-An item is the array `[name, quantity, price, VAT rate, unit]`. `adjustment` is optional. `detail` replaces the payment terms on every form but the pro forma invoice, so put a delivery term, a reason or a dunning level there. A page has 12 rows; long text may wrap onto extra sheets.
+An item is the array `[name, quantity, price, VAT rate, unit]`. `adjustment` is optional, and so are `dueCents`, the amount left after payments and credits, and `rounding`, the part of `gross` that is neither net nor tax; both are integer cents. `detail` replaces the payment terms on every form but the pro forma invoice, so put a delivery term, a reason or a dunning level there. A page has 12 rows; long text may wrap onto extra sheets.
